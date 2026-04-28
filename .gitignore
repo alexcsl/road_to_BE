@@ -1,0 +1,14 @@
+# Ignore the build directory
+/target/
+**/target/
+
+# Ignore Cargo lock files (optional, usually kept for binaries but ignored for libs)
+Cargo.lock
+
+# JetBrains/VS Code metadata
+.idea/
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
